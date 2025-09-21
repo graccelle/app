@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { useAuth } from '../App';
-import { FlaskConical, Mail, Lock, AlertCircle, Eye, EyeOff } from 'lucide-react';
+import { FlaskConical, Mail, Lock, AlertCircle, Eye, EyeOff, Users, GraduationCap, MessageCircle } from 'lucide-react';
 import axios from 'axios';
 
 const Login = () => {
