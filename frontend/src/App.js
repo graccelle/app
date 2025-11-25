@@ -13,6 +13,7 @@ import Social from "./components/Social";
 import Courses from "./components/Courses";
 import ChatBot from "./components/ChatBot";
 import PostDetail from "./components/PostDetail";
+import TodoApp from "./components/TodoApp";
 
 const BACKEND_URL = process.env.REACT_APP_BACKEND_URL;
 const API = `${BACKEND_URL}/api`;
@@ -128,17 +129,25 @@ function App() {
                 </ProtectedRoute>
               } 
             />
-            <Route 
-              path="/post/:type/:id" 
+            <Route
+              path="/post/:type/:id"
               element={
                 <ProtectedRoute>
                   <PostDetail />
                 </ProtectedRoute>
-              } 
+              }
             />
-            <Route 
-              path="/" 
-              element={token ? <Navigate to="/dashboard" /> : <Navigate to="/login" />} 
+            <Route
+              path="/todo"
+              element={
+                <ProtectedRoute>
+                  <TodoApp />
+                </ProtectedRoute>
+              }
+            />
+            <Route
+              path="/"
+              element={token ? <Navigate to="/dashboard" /> : <Navigate to="/login" />}
             />
           </Routes>
         </BrowserRouter>
